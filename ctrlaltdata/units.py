@@ -46,7 +46,7 @@ class UnitsAccessor(object):
 
     def convert_currency(self, metric, to_currency='USD', exact_day_match=True):
         """
-        changes foreign currency to us dollars at point in time
+        changes foreign currency to US dollars at point in time
         These are mid_rates not close prices.
         exact_day_match=False grabs close prices from day before
         exact_day_match=True gets same day mid prices
@@ -121,7 +121,7 @@ class UnitsAccessor(object):
 
     def convert_currency_aware_column(self, metric, to_currency='USD', exact_day_match=True):
         """
-        changes foreign currency to us dollars at point in time, when fed in a currency aware column with XMoney
+        changes foreign currency to US dollars at point in time, when fed in a currency aware column with XMoney
         These are mid_rates not close prices.
         exact_day_match=False grabs close prices from day before
         exact_day_match=True gets same day mid prices

@@ -89,7 +89,7 @@ def clean_string(my_str):
 
 def convert_pence_to_pounds(df,feature_name,feature_currency_name):
     """
-    For a dataframe with a feature and a column for its currency. convert pence value to pounds and the label too"""
+    For a dataframe with a feature and a column for its currency, convert pence value to pounds and the label too"""
     pence_indexes=df[feature_currency_name].isin(['GBp','IEp'])
     df.loc[pence_indexes,
                 feature_name]=df.loc[pence_indexes,feature_name]/100
@@ -100,7 +100,7 @@ def convert_metric_to_currency_aware_column(df, metric_name, currency_column):
     """for a dataFrame df with a feature and its associated currency in another column.
     Create a XMoney/MoneyPandas currency aware metric feature columns
     :str metric_name: column name of the metric
-    :str currency_column: columns name of the currency 
+    :str currency_column: column name of the currency 
     """
     # only add currency for those with non null values
     # indexes_with_currency = ~df[currency_column].isna()

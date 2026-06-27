@@ -50,7 +50,7 @@ class Features():
 
     def initial_claims(self):
         """
-        This function returns the time series for Initial Claimed filed to the U.S. Employment and
+        This function returns the time series for Initial Claims filed to the U.S. Employment and
         Training Administration as it was available originally.
         The data can also be viewed at https://fred.stlouisfed.org/series/ICSA
 
